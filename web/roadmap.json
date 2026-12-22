@@ -1,0 +1,24 @@
+{
+  "title": "Coming soon",
+  "note": "Here's what we're building next. Each one arrives by itself as an update, nothing to download.",
+  "items": [
+    {
+      "art": "stats",
+      "title": "Playtime stats",
+      "text": "Hours for every game, a weekly chart, your longest session and your play streaks.",
+      "icon": ""
+    },
+    {
+      "art": "rotation",
+      "title": "Poster rotation",
+      "text": "A different poster every session, or a new one every hour, chosen from the posters you like.",
+      "icon": ""
+    },
+    {
+      "art": "share",
+      "title": "Shareable card",
+      "text": "Turn your week of playtime or your favourite game into a good-looking image for Instagram or Discord.",
+      "icon": ""
+    }
+  ]
+}

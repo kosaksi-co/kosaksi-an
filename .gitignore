@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+config.json
+.DS_Store
+build-log.txt
+tools/*.txt
+.buildenv/
+_bundled.py
+_edition.json
